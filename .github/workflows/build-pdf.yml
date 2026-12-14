@@ -30,10 +30,12 @@ jobs:
       - name: Setup Pandoc
         uses: r-lib/actions/setup-pandoc@v2
         with:
-          pandoc-version: '3.6.4'
+          pandoc-version: '3.14'
 
       - name: Setup Typst
         uses: typst-community/setup-typst@v4
+        with:
+          typst-version: '0.15.1'
 
       - name: Build PDFs from paper*.md
         run: |
